@@ -1,4 +1,4 @@
-# TelecomX - Análisis de Churn
+# Telecom
 
 Análisis de evasión de clientes para identificar factores que contribuyen a la cancelación de servicios.
 
@@ -29,5 +29,6 @@ El dataset contiene información de clientes incluyendo:
 - Estado de churn (abandono)
 
 ## Resultados
+
 
 El análisis identifica factores de riesgo y genera recomendaciones para reducir la tasa de churn.
